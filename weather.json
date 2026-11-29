@@ -2,9 +2,9 @@
   "temperature": -6,
   "feelsLike": -12,
   "humidity": 77,
-  "windSpeed": 2.7,
+  "windSpeed": 2.8,
   "windDir": "w",
   "pressureMm": 766,
   "condition": "cloudy",
-  "updatedAt": "29.11.2026 22:44"
+  "updatedAt": "29.11.2026 22:54"
 }
