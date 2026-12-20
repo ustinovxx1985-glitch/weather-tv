@@ -2,9 +2,9 @@
   "temperature": -2,
   "feelsLike": -8,
   "humidity": 98,
-  "windSpeed": 2.7,
+  "windSpeed": 3.2,
   "windDir": "e",
   "pressureMm": 757,
   "condition": "overcast",
-  "updatedAt": "20.12.2026 00:52"
+  "updatedAt": "20.12.2026 03:27"
 }
