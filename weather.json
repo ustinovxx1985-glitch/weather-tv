@@ -1,10 +1,10 @@
 {
-  "temperature": -7,
-  "feelsLike": -13,
+  "temperature": -6,
+  "feelsLike": -11,
   "humidity": 93,
-  "windSpeed": 3.9,
-  "windDir": "se",
-  "pressureMm": 748,
-  "condition": "light-snow",
-  "updatedAt": "30.12.2026 05:25"
+  "windSpeed": 2,
+  "windDir": "s",
+  "pressureMm": 751,
+  "condition": "overcast",
+  "updatedAt": "30.12.2026 13:17"
 }
